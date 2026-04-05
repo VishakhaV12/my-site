@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LOGO V2 — Typographic only
+  Distinctive element: the em dash "—" in sienna, sitting like a signature punctuation.
+  This directly mirrors the voice profile: "double dashes as pivots or amplifiers."
+  Palette: #191512 (ink) · #B5401A (sienna) · #9C9288 (muted)
+  Dark-bg variant: swap ink text → #F5F0E6; sienna and muted stay.
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 520 108"
+  width="520"
+  height="108"
+  role="img"
+  aria-label="Vishakha Vallabh — Writer and Storyteller">
+
+  <title>Vishakha Vallabh — Writer &amp; Storyteller</title>
+
+  <!--
+    NAME + EM DASH
+    The dash is the brand's typographic signature — it completes the name
+    the way a writer ends a thought: with a pivot, not a full stop.
+    Font: Cormorant Garamond italic 400.
+  -->
+  <text
+    x="0" y="72"
+    font-family="'Cormorant Garamond', 'Book Antiqua', Georgia, serif"
+    font-size="56"
+    font-style="italic"
+    font-weight="400"
+    letter-spacing="-0.5">
+    <tspan class="name-text" fill="#191512">Vishakha Vallabh</tspan><tspan
+      class="dash-accent"
+      fill="#B5401A"
+      dx="-2"> &#x2014;</tspan>
+  </text>
+
+  <!--
+    SIENNA RULE
+    Width calibrated for "Vishakha Vallabh" at 56px.
+  -->
+  <rect class="rule-accent" x="0" y="84" width="370" height="1.5" fill="#B5401A"/>
+
+  <!--
+    DESCRIPTOR
+    Middle dots (·) as separators — literary, not corporate.
+  -->
+  <text
+    class="desc-text"
+    x="0" y="102"
+    font-family="'Cormorant Garamond', 'Book Antiqua', Georgia, serif"
+    font-size="11"
+    font-weight="400"
+    fill="#9C9288"
+    letter-spacing="3.2">WRITER &#xB7; STORYTELLER &#xB7; BANGALORE</text>
+
+</svg>

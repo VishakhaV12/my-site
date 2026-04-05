@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo Showcase</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Lora:wght@400&display=swap" rel="stylesheet">
+
+  <style>
+    /* --- Design system tokens (mirrored from styles.css) --- */
+    :root {
+      --cream:    #F5F0E6;
+      --ink:      #191512;
+      --ink-mid:  #4B443C;
+      --ink-light:#9C9288;
+      --sienna:   #B5401A;
+      --rule:     #CFC8B8;
+      --dark-bg:  #191512;
+      --dark-surface: #231F1B;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: #EFEAD8;
+      color: var(--ink);
+      font-family: 'Lora', Georgia, serif;
+      min-height: 100vh;
+      padding: 3rem 2rem 5rem;
+    }
+
+    /* --- Header --- */
+    .showcase-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .showcase-header__eyebrow {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 0.6875rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      margin-bottom: 1rem;
+    }
+
+    .showcase-header h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 500;
+      font-style: italic;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .showcase-header__rule {
+      width: 48px;
+      height: 1.5px;
+      background: var(--sienna);
+      margin: 1.5rem auto 0;
+    }
+
+    /* --- Logo block wrapper --- */
+    .logo-block {
+      max-width: 1040px;
+      margin: 0 auto 4rem;
+    }
+
+    .logo-block__label {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 0.6875rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      margin-bottom: 1.25rem;
+      padding-left: 0.25rem;
+    }
+
+    .logo-block__title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 500;
+      font-style: italic;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+
+    .logo-block__desc {
+      font-size: 0.875rem;
+      color: var(--ink-light);
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    /* --- Panels grid --- */
+    .panels {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .panel {
+      border-radius: 4px;
+      padding: 3.5rem 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .panel--light {
+      background: var(--cream);
+      border: 1px solid var(--rule);
+    }
+
+    .panel--dark {
+      background: var(--dark-bg);
+      border: 1px solid #2E2A26;
+    }
+
+    .panel__bg-label {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 0.6875rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      position: absolute;
+      top: 1rem;
+      right: 1.25rem;
+    }
+
+    .panel--light .panel__bg-label { color: #C8C0AE; }
+    .panel--dark  .panel__bg-label { color: #3E3A35; }
+
+    /* SVG scale control */
+    .panel svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* --- Divider between logo blocks --- */
+    .divider {
+      max-width: 1040px;
+      margin: 0 auto 4rem;
+      border: none;
+      border-top: 1px solid #D4CCBA;
+    }
+
+    /* --- Notes section --- */
+    .notes {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2.5rem 2.5rem;
+      background: var(--cream);
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+    }
+
+    .notes h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      font-style: italic;
+      color: var(--ink);
+      margin-bottom: 1.25rem;
+    }
+
+    .notes ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .notes li {
+      font-size: 0.875rem;
+      color: var(--ink-mid);
+      line-height: 1.6;
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .notes li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--sienna);
+    }
+
+    /* --- Responsive --- */
+    @media (max-width: 640px) {
+      .panels { grid-template-columns: 1fr; }
+      .panel  { padding: 2.5rem 1.75rem; }
+      body    { padding: 2rem 1rem 4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="showcase-header">
+    <p class="showcase-header__eyebrow">Brand Identity</p>
+    <h1>Logo Showcase</h1>
+    <div class="showcase-header__rule"></div>
+  </header>
+
+
+  <!-- ======================================================
+       LOGO V1 — Mark + Wordmark
+       ====================================================== -->
+  <div class="logo-block">
+    <p class="logo-block__label">Option 01</p>
+    <h2 class="logo-block__title">Mark + Wordmark</h2>
+    <p class="logo-block__desc">
+      Three editorial rules of decreasing weight — a motif that mirrors the website's animated hero rule.
+      The sienna accent on the thinnest stroke anchors the mark to the brand palette.
+      The wordmark sits in Cormorant Garamond italic, exactly as it appears in the site headings.
+    </p>
+
+    <div class="panels">
+
+      <!-- Light background -->
+      <div class="panel panel--light">
+        <span class="panel__bg-label">Light</span>
+
+        <!-- LOGO V1 — LIGHT VARIANT (inline SVG for crisp render) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 82" width="440" height="72" role="img" aria-label="Vishakha Vallabh — Writer and Storyteller">
+          <rect x="0" y="20" width="48"  height="7"   rx="1.5" fill="#191512"/>
+          <rect x="0" y="34" width="36"  height="4"   rx="1"   fill="#4B443C"/>
+          <rect x="0" y="45" width="23"  height="2.5" rx="0.8" fill="#B5401A"/>
+          <text x="64" y="52"
+            font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+            font-size="46" font-style="italic" font-weight="500"
+            fill="#191512" letter-spacing="-0.5">Vishakha Vallabh</text>
+          <text x="66" y="70"
+            font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+            font-size="10" font-weight="400"
+            fill="#9C9288" letter-spacing="2.8">WRITER &amp; STORYTELLER</text>
+        </svg>
+      </div>
+
+      <!-- Dark background -->
+      <div class="panel panel--dark">
+        <span class="panel__bg-label">Dark</span>
+
+        <!-- LOGO V1 — DARK VARIANT -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 82" width="440" height="72" role="img" aria-label="Vishakha Vallabh — Writer and Storyteller">
+          <rect x="0" y="20" width="48"  height="7"   rx="1.5" fill="#F5F0E6"/>
+          <rect x="0" y="34" width="36"  height="4"   rx="1"   fill="#C8C0AE"/>
+          <rect x="0" y="45" width="23"  height="2.5" rx="0.8" fill="#B5401A"/>
+          <text x="64" y="52"
+            font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+            font-size="46" font-style="italic" font-weight="500"
+            fill="#F5F0E6" letter-spacing="-0.5">Vishakha Vallabh</text>
+          <text x="66" y="70"
+            font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+            font-size="10" font-weight="400"
+            fill="#8A7F75" letter-spacing="2.8">WRITER &amp; STORYTELLER</text>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="divider">
+
+
+  <!-- ======================================================
+       LOGO V2 — Typographic
+       ====================================================== -->
+  <div class="logo-block">
+    <p class="logo-block__label">Option 02</p>
+    <h2 class="logo-block__title">Typographic Mark</h2>
+    <p class="logo-block__desc">
+      The em dash "&#x2014;" in sienna completes the name — a typographic signature that mirrors
+      the voice profile's defining quirk: double dashes as pivots. The sienna rule below
+      anchors it, the tracked descriptor grounds it. No icon needed.
+    </p>
+
+    <div class="panels">
+
+      <!-- Light background -->
+      <div class="panel panel--light">
+        <span class="panel__bg-label">Light</span>
+
+        <!-- LOGO V2 — LIGHT VARIANT -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 108" width="460" height="95" role="img" aria-label="Vishakha Vallabh — Writer and Storyteller">
+          <text x="0" y="72"
+            font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+            font-size="56" font-style="italic" font-weight="400" letter-spacing="-0.5">
+            <tspan fill="#191512">Vishakha Vallabh</tspan><tspan fill="#B5401A" dx="-2"> &#x2014;</tspan>
+          </text>
+          <rect x="0" y="84" width="370" height="1.5" fill="#B5401A"/>
+          <text x="0" y="102"
+            font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+            font-size="11" font-weight="400"
+            fill="#9C9288" letter-spacing="3.2">WRITER &#xB7; STORYTELLER &#xB7; BANGALORE</text>
+        </svg>
+      </div>
+
+      <!-- Dark background -->
+      <div class="panel panel--dark">
+        <span class="panel__bg-label">Dark</span>
+
+        <!-- LOGO V2 — DARK VARIANT -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 108" width="460" height="95" role="img" aria-label="Vishakha Vallabh — Writer and Storyteller">
+          <text x="0" y="72"
+            font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+            font-size="56" font-style="italic" font-weight="400" letter-spacing="-0.5">
+            <tspan fill="#F5F0E6">Vishakha Vallabh</tspan><tspan fill="#B5401A" dx="-2"> &#x2014;</tspan>
+          </text>
+          <rect x="0" y="84" width="370" height="1.5" fill="#B5401A"/>
+          <text x="0" y="102"
+            font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+            font-size="11" font-weight="400"
+            fill="#8A7F75" letter-spacing="3.2">WRITER &#xB7; STORYTELLER &#xB7; BANGALORE</text>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ======================================================
+       NOTES
+       ====================================================== -->
+  <div class="notes">
+    <h2>Usage notes</h2>
+    <ul>
+      <li>For dark backgrounds, use the standalone SVG files and swap the fill values as noted in each file's comments — ink fills become cream (#F5F0E6), the sienna accent stays.</li>
+      <li>Both logos use Cormorant Garamond italic — the same typeface as the website headings. They are typographically consistent with the full site.</li>
+      <li>The sienna accent (#B5401A) appears in the mark, the em dash, and the rule — three places only. Don't add it elsewhere.</li>
+      <li>V2 rule width (370px) is calibrated for "Vishakha Vallabh" at 56px. If you scale the logo up significantly, adjust the rule's <code>width</code> attribute proportionally.</li>
+    </ul>
+  </div>
+
+</body>
+</html>

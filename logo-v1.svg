@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LOGO V1 — Mark + Wordmark
+  Palette: #191512 (ink) · #4B443C (ink-mid) · #B5401A (sienna) · #9C9288 (muted)
+  Dark-bg variant: swap ink fills → #F5F0E6 and #C8C0AF; accent stays.
+-->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 500 82"
+  width="500"
+  height="82"
+  role="img"
+  aria-label="Vishakha Vallabh — Writer and Storyteller">
+
+  <title>Vishakha Vallabh — Writer &amp; Storyteller</title>
+
+  <!--
+    MARK: Three editorial rules
+    The stacked, decreasing rules mirror the website hero rule motif.
+    Top = heaviest (primary ink), middle = mid-weight, bottom = accent sienna.
+  -->
+  <rect class="mark-primary"   x="0" y="20" width="48"  height="7"   rx="1.5" fill="#191512"/>
+  <rect class="mark-secondary" x="0" y="34" width="36"  height="4"   rx="1"   fill="#4B443C"/>
+  <rect class="mark-accent"    x="0" y="45" width="23"  height="2.5" rx="0.8" fill="#B5401A"/>
+
+  <!--
+    WORDMARK
+    Font: Cormorant Garamond italic 500 (load via HTML link or @font-face).
+    Fallback: Book Antiqua, Georgia.
+  -->
+  <text
+    class="wm-name"
+    x="64" y="52"
+    font-family="'Cormorant Garamond', 'Book Antiqua', Georgia, serif"
+    font-size="46"
+    font-style="italic"
+    font-weight="500"
+    fill="#191512"
+    letter-spacing="-0.5">Vishakha Vallabh</text>
+
+  <text
+    class="wm-sub"
+    x="66" y="70"
+    font-family="'Cormorant Garamond', 'Book Antiqua', Georgia, serif"
+    font-size="10"
+    font-weight="400"
+    fill="#9C9288"
+    letter-spacing="2.8">WRITER &amp; STORYTELLER</text>
+
+</svg>

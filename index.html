@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Freelance content writer and storyteller. Websites, brand copy, children's stories, book reviews — prose that sounds like a person, not a policy document.">
+  <title>Vishakha Vallabh — Writer &amp; Storyteller</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================================================
+       NAV
+       =================================================== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav__logo" aria-label="Vishakha Vallabh — home">
+      <!--
+        Logo V2 (typographic) — trimmed to name + rule only.
+        Descriptor omitted at nav scale; it would be ~4px tall and illegible.
+        viewBox clips at y=90, just below the sienna rule.
+        Ink fills adapt automatically when .nav.scrolled shifts background.
+      -->
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 520 90"
+        class="nav__logo-svg"
+        aria-hidden="true"
+        focusable="false">
+        <text
+          x="0" y="72"
+          font-family="'Cormorant Garamond','Book Antiqua',Georgia,serif"
+          font-size="56"
+          font-style="italic"
+          font-weight="400"
+          letter-spacing="-0.5">
+          <tspan fill="#191512">Vishakha Vallabh</tspan><tspan fill="#B5401A" dx="-2"> &#x2014;</tspan>
+        </text>
+        <rect x="0" y="84" width="370" height="1.5" fill="#B5401A"/>
+      </svg>
+    </a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav__links" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Work</a></li>
+      <li><a href="#testimonials">Kind Words</a></li>
+      <li><a href="#contact">Get in Touch</a></li>
+    </ul>
+  </nav>
+
+  <!-- Mobile full-screen menu -->
+  <div class="nav__mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation menu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#services" class="mobile-link">Work</a>
+    <a href="#testimonials" class="mobile-link">Kind Words</a>
+    <a href="#contact" class="mobile-link">Get in Touch</a>
+  </div>
+
+
+  <!-- ===================================================
+       HERO
+       =================================================== -->
+  <section class="hero" id="hero" aria-label="Introduction">
+    <span class="hero__vert" aria-hidden="true">Writer &nbsp;·&nbsp; Storyteller &nbsp;·&nbsp; Bangalore</span>
+
+    <p class="hero__eyebrow">Writer &nbsp;·&nbsp; Storyteller &nbsp;·&nbsp; Content Strategist</p>
+
+    <h1 class="hero__headline">
+      I write because<br>
+      <em>the right words</em><br>
+      change things.
+    </h1>
+
+    <div class="hero__rule-wrap" aria-hidden="true">
+      <div class="hero__rule"></div>
+    </div>
+
+    <p class="hero__subhead">
+      Websites, stories, book reviews, brand content — I write across formats and voices, but the through-line is always the same: prose that sounds like a person, not a policy document.
+    </p>
+
+    <div class="hero__ctas">
+      <a href="#contact" class="btn btn--primary">Tell me what you need written</a>
+      <a href="#services" class="btn btn--ghost">See what I write &nbsp;→</a>
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       ABOUT
+       =================================================== -->
+  <section class="about" id="about" aria-label="About">
+    <div class="container">
+      <div class="about__meta">
+        <span class="label">About</span>
+        <hr class="hr" aria-hidden="true">
+      </div>
+
+      <div class="about__grid reveal">
+        <div class="about__headline-col">
+          <h2 class="about__headline">I didn't set out to become a content writer.</h2>
+        </div>
+        <div class="about__body">
+          <p>I set out to tell stories — and somewhere along the way, I figured out that businesses need stories too, they just don't always know how to ask for them.</p>
+          <p>I work with founders, startups, and independent creators who have something real to say and need someone who can say it without flattening it. The startup I'm currently writing for helps divorced women rebuild their lives and find their footing. Before that, a children's story series set in a community in Bangalore, where I had to hold eight-year-old readers and their parents at the same time. These aren't similar projects. That's the point.</p>
+          <p>My range is wide — children's books to brand copy to long-form criticism — because language itself is wide, and I gave up early on the idea that a good writer should stay in one lane.</p>
+          <p>I also write book reviews on Substack, which is less a side project and more the thing I do when I want to write something no one asked me to. If you want to know what I actually sound like when I have no brief to follow, that's where to look.</p>
+          <p>And I work with AI tools — not because it's fashionable, but because I've found ways to use them that make the writing faster without making it worse. That's a harder thing to do than it sounds.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       SERVICES
+       =================================================== -->
+  <section class="services" id="services" aria-label="Services">
+    <div class="container">
+      <div class="services__header reveal">
+        <div class="services__meta">
+          <span class="label">What I Do</span>
+          <hr class="hr" aria-hidden="true">
+        </div>
+        <p class="services__intro">Most content problems aren't content problems.<br><em style="font-family: var(--font-display); font-style: italic;">They're clarity problems.</em></p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card reveal">
+          <div class="service-card__num">01</div>
+          <h3>Website &amp; Brand Copy</h3>
+          <p>The words on your website are doing a job whether you like it or not — either pulling people in or letting them drift. I write homepages, about pages, and landing pages that stop the scroll, establish trust, and move the reader toward a decision. Voice-matched to you, not to a template.</p>
+          <div class="service-card__for">Good for: founders, small businesses, startups launching or relaunching their web presence.</div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">02</div>
+          <h3>Blog &amp; Long-Form Content</h3>
+          <p>Blog content that builds authority takes time to work — which means it has to be worth reading long enough to build anything. I write for businesses on content retainers who want pieces that hold an argument, hold a reader, and hold up six months from now.</p>
+          <div class="service-card__for">Good for: businesses with something substantive to say and the patience to say it consistently.</div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">03</div>
+          <h3>Children's Stories &amp; Series Development</h3>
+          <p>Children's publishing is a specific craft — the gap between a story kids ask to hear again and one they tolerate is enormous, and it's in the details. I'm currently writing a multi-book series set in a Bangalore community. Original stories, series arcs, character development, editorial feedback on existing drafts.</p>
+          <div class="service-card__for">Good for: publishers, ed-tech platforms, parents commissioning original content, creators building children's IP.</div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">04</div>
+          <h3>Book Reviews &amp; Editorial Writing</h3>
+          <p>Reviews that have a point of view. Not plot summaries. Not polite equivocations. If you want criticism that readers trust because it takes an actual position and defends it with specifics — for a publication, an author platform, or a Substack — that's what I write.</p>
+          <div class="service-card__for">Good for: publications, author PR, literary Substacks, editorial platforms.</div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-card__num">05</div>
+          <h3>Content Strategy &amp; AI-Assisted Workflows</h3>
+          <p>If you need more content without producing worse content, I can build you a workflow that uses AI at the right points and human judgment everywhere it matters. I'm doing this for my own practice and for clients. The results are faster turnaround, lower cost per piece, no drop in reader experience.</p>
+          <div class="service-card__for">Good for: businesses scaling content output without scaling the team.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       TESTIMONIALS
+       =================================================== -->
+  <section class="testimonials" id="testimonials" aria-label="Testimonials">
+    <div class="container">
+      <div class="testimonials__meta">
+        <span class="label">Kind Words</span>
+        <hr class="hr" aria-hidden="true">
+      </div>
+
+      <div class="testimonials__grid">
+
+        <div class="testimonial-card reveal">
+          <blockquote>Your copy finally made our mission legible to people who don't already believe in it. That's the whole job, and you did it.</blockquote>
+          <cite>— Founder, [Startup Name]</cite>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <blockquote>What I didn't expect was not having to re-explain the brief every time. She understood the voice after the first piece and held it for twelve more.</blockquote>
+          <cite>— [Client Name], [Company]</cite>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <blockquote>My daughter asked for the story three nights in a row. That was the brief — she nailed it in the first draft.</blockquote>
+          <cite>— [Parent / Publisher / Collaborator]</cite>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       CTA BAND
+       =================================================== -->
+  <section class="cta-section" id="cta" aria-label="Call to action">
+    <div class="container--narrow">
+      <p class="cta-section__eyebrow">The writing on your website is either working for you or it isn't. There's no neutral.</p>
+      <h2>If you've read this far, you probably already know whether we'd work well together.</h2>
+      <p class="cta-section__body">I'm not the right writer for everyone — and I'd rather be honest about that upfront than waste both our time. But if you need someone who reads carefully, writes specifically, and doesn't deliver drafts that could have come from anywhere: I'd like to hear what you're working on.</p>
+      <a href="#contact" class="btn btn--primary btn--large">Let's talk</a>
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       CONTACT
+       =================================================== -->
+  <section class="contact" id="contact" aria-label="Contact">
+    <div class="container">
+      <div class="contact__inner">
+
+        <div class="contact__header reveal">
+          <div class="contact__label label">Get in Touch</div>
+          <h2>Tell me what's broken<br>or what you're building.</h2>
+          <p class="contact__desc">I'm based in India and work with clients across time zones. Currently taking on website copy, content retainers, children's story development, book reviews, and one-off editorial pieces.<br><br>The fastest way to reach me: tell me what you need, what you've tried before, and what didn't work. That last part is usually the most useful.</p>
+        </div>
+
+        <div class="contact__form-wrap reveal">
+          <form class="contact__form" id="contactForm" novalidate>
+
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="What should I call you?"
+                autocomplete="name"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Where can I reach you?"
+                autocomplete="email"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="project">What you're working on</label>
+              <textarea
+                id="project"
+                name="project"
+                rows="6"
+                placeholder="Tell me what you need, what you've tried before, and what didn't work."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Send it over</button>
+
+          </form>
+
+          <p class="form-success" id="formSuccess" role="alert">
+            Got it — I'll be in touch. &nbsp;Thank you for reaching out.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       FOOTER
+       =================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">[Your Name]</div>
+        <div class="footer__tagline">Writer &nbsp;·&nbsp; Storyteller &nbsp;·&nbsp; Based in India</div>
+        <nav class="footer__links" aria-label="Footer links">
+          <a href="#" aria-label="Substack">Substack</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:[your@email.com]">[your@email.com]</a>
+        </nav>
+        <div class="footer__copy">&copy; 2026</div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ===================================================
+       WIDGET DOCK — must come before <script> so elements
+       exist when JS runs
+       =================================================== -->
+  <div class="widget-dock" id="widgetDock">
+
+    <!-- ── Q&A Chat Window ─────────────────────────────── -->
+    <div class="chat-window" id="chatWindow" aria-hidden="true" role="dialog" aria-label="Chat with Vishakha's assistant">
+      <div class="chat-header">
+        <div>
+          <div class="chat-header__name">Vishakha's Assistant</div>
+          <div class="chat-header__sub">Ask about work, services, or getting in touch</div>
+        </div>
+        <button class="chat-close" id="chatClose" aria-label="Close chat">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg chat-msg--bot">Hi — I'm Vishakha's assistant. Ask me about her work, services, or how to get in touch.</div>
+      </div>
+      <div class="chat-typing" id="chatTyping" aria-live="polite"><span></span><span></span><span></span></div>
+      <form class="chat-form" id="chatForm" novalidate>
+        <input type="text" class="chat-input" id="chatInput" placeholder="Type a message…" autocomplete="off" aria-label="Your message" maxlength="500">
+        <button type="submit" class="chat-send" id="chatSend" aria-label="Send">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- ── Proposal Intake Window ──────────────────────── -->
+    <div class="proposal-window" id="proposalWindow" aria-hidden="true" role="dialog" aria-label="Get a proposal">
+      <div class="proposal-header">
+        <div class="proposal-header__info">
+          <div class="proposal-header__name">Get a Proposal</div>
+          <div class="proposal-progress">
+            <div class="progress-bar">
+              <div class="progress-bar__fill" id="proposalProgressFill" style="width:0%"></div>
+            </div>
+            <span class="progress-label" id="proposalProgressLabel">Step 1 of 6</span>
+          </div>
+        </div>
+        <button class="chat-close" id="proposalClose" aria-label="Close">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="chat-messages" id="proposalMessages"></div>
+      <div class="chat-typing" id="proposalTyping" aria-live="polite"><span></span><span></span><span></span></div>
+      <form class="chat-form" id="proposalForm" novalidate>
+        <input type="text" class="chat-input" id="proposalInput" placeholder="Your answer…" autocomplete="off" aria-label="Your answer" maxlength="500">
+        <button type="submit" class="chat-send chat-send--proposal" id="proposalSend" aria-label="Send">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- ── Launcher buttons ────────────────────────────── -->
+    <div class="widget-launchers" id="widgetLaunchers">
+      <button class="launcher-btn launcher-btn--proposal" id="proposalBubble" aria-label="Get a proposal">
+        <span class="launcher-dot launcher-dot--proposal" aria-hidden="true"></span>
+        Get Proposal
+      </button>
+      <button class="launcher-btn" id="chatBubble" aria-label="Ask a question">
+        <span class="launcher-dot" aria-hidden="true"></span>
+        Ask me anything
+      </button>
+    </div>
+
+  </div><!-- /widget-dock -->
+
+
+  <!-- ===================================================
+       JAVASCRIPT
+       =================================================== -->
+  <script>
+    // --- Nav: scroll state ---
+    const nav = document.getElementById('nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // --- Mobile menu ---
+    const toggle     = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = mobileMenu.querySelectorAll('.mobile-link');
+
+    const closeMenu = () => {
+      toggle.classList.remove('open');
+      mobileMenu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    };
+    toggle.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      toggle.classList.toggle('open', isOpen);
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+    mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+    // --- Scroll reveal ---
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer  = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const siblings = Array.from(
+          entry.target.parentElement.querySelectorAll('.reveal:not(.visible)')
+        );
+        const delay = siblings.indexOf(entry.target) * 80;
+        setTimeout(() => entry.target.classList.add('visible'), delay);
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => observer.observe(el));
+
+    // --- Contact form ---
+    const contactForm    = document.getElementById('contactForm');
+    const formSuccess = document.getElementById('formSuccess');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name    = contactForm.name.value.trim();
+      const email   = contactForm.email.value.trim();
+      const project = contactForm.project.value.trim();
+      if (!name || !email || !project) {
+        [contactForm.name, contactForm.email, contactForm.project].forEach(field => {
+          if (!field.value.trim()) {
+            field.style.borderColor = 'var(--sienna)';
+            field.addEventListener('input', () => { field.style.borderColor = ''; }, { once: true });
+          }
+        });
+        return;
+      }
+      contactForm.style.opacity = '0';
+      contactForm.style.transition = 'opacity 0.4s ease';
+      setTimeout(() => { contactForm.style.display = 'none'; formSuccess.classList.add('visible'); }, 400);
+    });
+
+    // --- Smooth anchor scroll ---
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', (e) => {
+        const target = document.querySelector(anchor.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+        const top = target.getBoundingClientRect().top + window.scrollY - (nav.offsetHeight + 24);
+        window.scrollTo({ top, behavior: 'smooth' });
+      });
+    });
+
+
+    // =============================================================
+    // WIDGET DOCK
+    // =============================================================
+    const widgetLaunchers    = document.getElementById('widgetLaunchers');
+
+    // Q&A refs
+    const chatBubble    = document.getElementById('chatBubble');
+    const chatWindow    = document.getElementById('chatWindow');
+    const chatClose     = document.getElementById('chatClose');
+    const chatMessages  = document.getElementById('chatMessages');
+    const chatTyping    = document.getElementById('chatTyping');
+    const chatForm      = document.getElementById('chatForm');
+    const chatInput     = document.getElementById('chatInput');
+    const chatSend      = document.getElementById('chatSend');
+
+    // Proposal refs
+    const proposalBubble        = document.getElementById('proposalBubble');
+    const proposalWindow        = document.getElementById('proposalWindow');
+    const proposalClose         = document.getElementById('proposalClose');
+    const proposalMessages      = document.getElementById('proposalMessages');
+    const proposalTyping        = document.getElementById('proposalTyping');
+    const proposalForm          = document.getElementById('proposalForm');
+    const proposalInput         = document.getElementById('proposalInput');
+    const proposalSend          = document.getElementById('proposalSend');
+    const proposalProgressFill  = document.getElementById('proposalProgressFill');
+    const proposalProgressLabel = document.getElementById('proposalProgressLabel');
+
+    // State
+    let activeWidget     = null;  // null | 'chat' | 'proposal'
+    let chatHistory      = [];
+    let chatSending      = false;
+    let proposalHistory  = [];
+    let proposalSending  = false;
+    let proposalStarted  = false;
+    let proposalDone     = false;
+
+    // --- Open / close ---
+    function openWidget(type) {
+      if (activeWidget === type) return;
+      activeWidget = type;
+      widgetLaunchers.classList.add('hidden');
+
+      if (type === 'chat') {
+        chatWindow.classList.add('open');
+        chatWindow.setAttribute('aria-hidden', 'false');
+        setTimeout(() => chatInput.focus(), 300);
+      } else {
+        proposalWindow.classList.add('open');
+        proposalWindow.setAttribute('aria-hidden', 'false');
+        if (!proposalStarted) { proposalStarted = true; startProposal(); }
+        else if (!proposalDone) setTimeout(() => proposalInput.focus(), 300);
+      }
+    }
+
+    function closeWidget() {
+      if (!activeWidget) return;
+      const type = activeWidget;
+      activeWidget = null;
+      if (type === 'chat') {
+        chatWindow.classList.remove('open');
+        chatWindow.setAttribute('aria-hidden', 'true');
+      } else {
+        proposalWindow.classList.remove('open');
+        proposalWindow.setAttribute('aria-hidden', 'true');
+      }
+      setTimeout(() => widgetLaunchers.classList.remove('hidden'), 220);
+    }
+
+    chatBubble.addEventListener('click',    () => activeWidget === 'chat'     ? closeWidget() : openWidget('chat'));
+    proposalBubble.addEventListener('click',() => activeWidget === 'proposal' ? closeWidget() : openWidget('proposal'));
+    chatClose.addEventListener('click',     closeWidget);
+    proposalClose.addEventListener('click', closeWidget);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && activeWidget) closeWidget(); });
+
+    // --- Shared helpers ---
+    function addMsg(container, text, role) {
+      const d = document.createElement('div');
+      d.className = `chat-msg chat-msg--${role === 'user' ? 'user' : 'bot'}`;
+      d.textContent = text;
+      container.appendChild(d);
+      container.scrollTop = container.scrollHeight;
+    }
+
+    function setTyping(indicator, on) {
+      indicator.classList.toggle('visible', on);
+    }
+
+    // --- Q&A chat ---
+    function setChatSending(on) {
+      chatSending = on;
+      chatSend.disabled  = on;
+      chatInput.disabled = on;
+    }
+
+    chatForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const text = chatInput.value.trim();
+      if (!text || chatSending) return;
+
+      chatInput.value = '';
+      addMsg(chatMessages, text, 'user');
+      chatHistory.push({ role: 'user', content: text });
+      setChatSending(true);
+      setTyping(chatTyping, true);
+
+      try {
+        const res  = await fetch('/api/chat', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: chatHistory }),
+        });
+        const data = await res.json();
+        setTyping(chatTyping, false);
+        const reply = data.reply || "Something went wrong — try again or use the contact form.";
+        addMsg(chatMessages, reply, 'assistant');
+        chatHistory.push({ role: 'assistant', content: reply });
+      } catch (_) {
+        setTyping(chatTyping, false);
+        addMsg(chatMessages, "Couldn't reach the server. Please use the contact form.", 'assistant');
+      } finally {
+        setChatSending(false);
+        chatInput.focus();
+      }
+    });
+
+    // --- Proposal intake ---
+    function updateProgress(step) {
+      proposalProgressFill.style.width = `${Math.round((step / 6) * 100)}%`;
+      proposalProgressLabel.textContent = `Step ${step} of 6`;
+    }
+
+    function setProposalSending(on) {
+      proposalSending = on;
+      proposalSend.disabled  = on;
+      if (!proposalDone) proposalInput.disabled = on;
+    }
+
+    async function callChat(messages) {
+      const res  = await fetch('/api/chat', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ messages }),
+      });
+      return res.json();
+    }
+
+    async function startProposal() {
+      // Auto-send the intake trigger — user never types this
+      proposalHistory.push({ role: 'user', content: "I'd like to get a proposal." });
+      proposalInput.disabled = true;
+      proposalSend.disabled  = true;
+      setTyping(proposalTyping, true);
+
+      try {
+        const data = await callChat(proposalHistory);
+        setTyping(proposalTyping, false);
+        if (data.reply) {
+          addMsg(proposalMessages, data.reply, 'assistant');
+          proposalHistory.push({ role: 'assistant', content: data.reply });
+        }
+        if (data.intake_step) updateProgress(data.intake_step);
+      } catch (_) {
+        setTyping(proposalTyping, false);
+        addMsg(proposalMessages, "Couldn't start the intake. Please close and try again.", 'assistant');
+      } finally {
+        proposalInput.disabled = false;
+        proposalSend.disabled  = false;
+        proposalInput.focus();
+      }
+    }
+
+    proposalForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const text = proposalInput.value.trim();
+      if (!text || proposalSending || proposalDone) return;
+
+      proposalInput.value = '';
+      addMsg(proposalMessages, text, 'user');
+      proposalHistory.push({ role: 'user', content: text });
+      setProposalSending(true);
+      setTyping(proposalTyping, true);
+
+      try {
+        const data = await callChat(proposalHistory);
+        setTyping(proposalTyping, false);
+
+        if (data.reply) {
+          addMsg(proposalMessages, data.reply, 'assistant');
+          proposalHistory.push({ role: 'assistant', content: data.reply });
+        }
+        if (data.intake_step) updateProgress(data.intake_step);
+
+        if (data.intake_complete) {
+          proposalDone = true;
+          // Mark as complete
+          proposalProgressFill.style.width = '100%';
+          proposalProgressLabel.textContent = 'Complete';
+          proposalInput.disabled = true;
+          proposalSend.disabled  = true;
+          proposalInput.placeholder = 'Intake complete';
+
+          // Fire and forget — backend stub logs the data
+          fetch('/api/generate-proposal', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ intake_data: data.intake_data, conversation: proposalHistory }),
+          }).catch(() => {});
+        }
+      } catch (_) {
+        setTyping(proposalTyping, false);
+        addMsg(proposalMessages, "Something went wrong. Please try again.", 'assistant');
+      } finally {
+        setProposalSending(false);
+        if (!proposalDone) proposalInput.focus();
+      }
+    });
+
+  </script>
+
+</body>
+</html>
